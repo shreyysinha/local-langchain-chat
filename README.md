@@ -73,7 +73,7 @@ Browser displays the answer
 
 - `web_chat.html` — chat interface, styling, and browser-side conversation history.
 - `web_chat.py` — local HTTP server, input validation, and Groq model requests.
-- `requirements.txt` — Python packages for this project and its examples.
+- `requirements.txt` — Python packages required to run this chat app.
 - `.env` — local Groq API key; ignored by Git.
 
 The browser keeps conversation history in memory and sends it with each question. Reloading the page or choosing **New chat** clears that history. The server accepts at most 20 messages per request and limits message size.
